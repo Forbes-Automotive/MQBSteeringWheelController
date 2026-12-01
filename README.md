@@ -402,7 +402,7 @@ real hardware here.
 
 ### MEB chassis (ID.x)
 
-Added from [PR #2](https://github.com/adamforbes92/MQBSteeringWheelController/pull/2)
+Added from [PR #2](https://github.com/Forbes-Automotive/MQBSteeringWheelController/pull/2)
 (waldo22), who fits Atlas / Taos MQB buttons to an ID.4 / ID. Buzz. Their captures of MQB
 wheels in an ID.4 show the same `0x0E` / `0x0F` layout as MQB, so the firmware builds an MEB
 chassis frame exactly like an MQB one. What differs is two button codes: pre-2024 MEB cars
@@ -623,7 +623,7 @@ card.
 
 Everything happens on the **OTA** tab; USB is only needed for the very first install, or if the web interface is ever lost.
 
-- **Update from GitHub** — press **Check for updates**. The page reads the release list from [`adamforbes92/MQBSteeringWheelController`](https://github.com/adamforbes92/MQBSteeringWheelController) (`Releases/releases.json` plus the `V…` folders), shows *Installed* vs. *Latest* (older and beta releases sit behind a tick-box, for rolling back), then installs the selected version in six tracked steps: download and flash the web UI, verify it, download and flash the firmware, reboot. The browser needs internet *while it can still reach the controller* — join the controller to your router in the **Home WiFi (Bridge Mode)** card, put the phone on the same network and open the address the card shows (`http://mfsw.local/` works there too). On the controller's own access point alone most phones drop mobile data.
+- **Update from GitHub** — press **Check for updates**. The page reads the release list from [`Forbes-Automotive/MQBSteeringWheelController`](https://github.com/Forbes-Automotive/MQBSteeringWheelController) (`Releases/releases.json` plus the `V…` folders), shows *Installed* vs. *Latest* (older and beta releases sit behind a tick-box, for rolling back), then installs the selected version in six tracked steps: download and flash the web UI, verify it, download and flash the firmware, reboot. The browser needs internet *while it can still reach the controller* — join the controller to your router in the **Home WiFi (Bridge Mode)** card, put the phone on the same network and open the address the card shows (`http://mfsw.local/` works there too). On the controller's own access point alone most phones drop mobile data.
 - **Home WiFi (Bridge Mode)** — the controller joins a home or garage network as a station alongside its own access point. Scan or type the network name, save, and once it shows *Connected* the controller is reachable from that network as well. It tries hard for 20 s after boot, then once every 5 minutes, so a saved network can't disturb the access point when the car is parked away from home.
 - **Update from Files** — no internet needed: download `littlefs.bin` and `firmware.bin` from the newest `Releases/V…/` folder and upload them here, **Filesystem** (web UI) first, then **Firmware**. The device reboots after the firmware.
 

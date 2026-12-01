@@ -36,7 +36,7 @@ void setup() {
   ota_config_t ocfg = otaDefaultConfig();
   ocfg.fwVersion = FW_VERSION;
   ocfg.product = "MFSW Controller";
-  ocfg.githubRepo = "adamforbes92/MQBSteeringWheelController"; // Releases/ + releases.json for "Check for updates"
+  ocfg.githubRepo = "Forbes-Automotive/MQBSteeringWheelController"; // Releases/ + releases.json for "Check for updates"
   ocfg.boardId = MFSW_BOARD_ID;     // picks this board's images out of releases.json ("boards")
   ocfg.boardName = MFSW_BOARD_NAME; // shown on the OTA tab
   otaManagerInit(&ocfg);
