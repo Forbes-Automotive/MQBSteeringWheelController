@@ -1,0 +1,53 @@
+{
+  "product": "MFSW Controller",
+  "subtitle": "Installation & Assembly Manual",
+  "firmware": "1.12",
+  "repo": "https://github.com/Forbes-Automotive/MQBSteeringWheelController",
+  "pdf_name": "MFSW-Controller-Installation-Manual",
+  "cover_image": "Images/PCBOverview.png",
+  "vars": {
+    "mx_ways": "12",
+    "repo_name": "Forbes-Automotive/MQBSteeringWheelController",
+    "repo_url": "https://github.com/Forbes-Automotive/MQBSteeringWheelController",
+    "fuse": "a 3 A fuse",
+    "power_feed": "The MFSW Controller wants **ignition-switched 12 V** (live only with the ignition on). If you use the high-side output, its load is fed through the controller too: size the fuse for it.",
+    "disclaimer_extra": "**Vehicle-specific values.** Button codes, LIN frame IDs, resistances and calibration are car- and wheel-specific. Check every output against your own car and radio before relying on it. The steering wheel carries the driver's airbag: Forbes Automotive accepts no responsibility for any incident arising from work on or near it."
+  },
+  "plugs": [
+    {
+      "id": "main",
+      "type": "mx23a",
+      "pins": 12,
+      "title": "Main Plug (JAE MX23A 12-way)",
+      "subtitle": "Looking into the board's header: pin 1 top right, pin 7 bottom right",
+      "labels": {
+        "1": "+12 V ignition (PWR_IN)",
+        "2": "Ground",
+        "3": "LIN 1: steering wheel",
+        "4": "LIN 2: car (gateway / BCM)",
+        "5": "CAN High",
+        "6": "CAN Low",
+        "7": "Aux light in (PWM)",
+        "8": "Radio resistive out (RA)",
+        "9": "5 V out (optional)",
+        "10": "High-side out (OUTPUT1)",
+        "12": "Ground (S3 board only)"
+      },
+      "note": "Grey pins are unused. Numbering is the board header's: see the header photo for where each pin sits.",
+      "mirror": true
+    }
+  ],
+  "stills": [
+    {
+      "src": "docs/video/mfsw-fit-new-wheel.mp4",
+      "width": 960,
+      "frames": {
+        "mfsw-initial-setup": 0.18,
+        "mfsw-step1": 0.28,
+        "mfsw-step2": 0.56,
+        "mfsw-step3": 0.74,
+        "mfsw-step4": 0.87
+      }
+    }
+  ]
+}

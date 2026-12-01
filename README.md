@@ -29,6 +29,8 @@ the S3) and the OTA tab only offers releases carrying images for the board it ru
 
 ---
 
+**Installation & Assembly Manual:** [read it on GitHub](docs/INSTALLATION.md) or [download the print-ready PDF](docs/MFSW-Controller-Installation-Manual.pdf): plugs and pins, wiring, fitting and first setup, step by step.
+
 ## Features at a Glance
 
 | Feature | Detail |
