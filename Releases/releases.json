@@ -7,6 +7,49 @@
   },
   "releases": [
     {
+      "version": "1.27",
+      "channel": "beta",
+      "date": "2026-12-20",
+      "ota": true,
+      "notes": "Touran-type MQB wheels, second fix: the cruise frame's (0x0F) constant status byte is no longer read as a held button (Learn took 0x40 for every button), a missed 0x0F answer no longer counts as a release, and 0x0E byte 4 = 90 / A3 is detected as MQB.",
+      "boards": {
+        "esp32": {
+          "firmware": {
+            "path": "V1.27/firmware.bin",
+            "size": 1247072,
+            "sha256": "cae8127db48d4aee2562a4664812a1502d250fb5037f97a38a3a2c49a76c557a"
+          },
+          "filesystem": {
+            "path": "V1.27/littlefs.bin",
+            "size": 655360,
+            "sha256": "b5c7542f8b408902cc549153e77e7af3dad3e8498da62a7728868798f23141cb"
+          }
+        },
+        "esp32s3": {
+          "firmware": {
+            "path": "V1.27-S3/firmware.bin",
+            "size": 1225472,
+            "sha256": "45fb76347eca493f1f2e0c9f04493a2f979bddd93fda4e3c9447577dc3e0a556"
+          },
+          "filesystem": {
+            "path": "V1.27-S3/littlefs.bin",
+            "size": 1048576,
+            "sha256": "129ece924d63c85b7c34788dc504079c48da27601058b296fc66d215c3b09227"
+          }
+        }
+      },
+      "firmware": {
+        "path": "V1.27/firmware.bin",
+        "size": 1247072,
+        "sha256": "cae8127db48d4aee2562a4664812a1502d250fb5037f97a38a3a2c49a76c557a"
+      },
+      "filesystem": {
+        "path": "V1.27/littlefs.bin",
+        "size": 655360,
+        "sha256": "b5c7542f8b408902cc549153e77e7af3dad3e8498da62a7728868798f23141cb"
+      }
+    },
+    {
       "version": "1.26",
       "channel": "beta",
       "date": "2026-12-20",
