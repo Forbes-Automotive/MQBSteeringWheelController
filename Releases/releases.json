@@ -7,6 +7,49 @@
   },
   "releases": [
     {
+      "version": "1.26",
+      "channel": "beta",
+      "date": "2026-12-20",
+      "ota": true,
+      "notes": "Wheel detect: 2020 Touran-type MQB wheels (that also answer 0x0C) are no longer taken for a VW Up!. Rolling counter in the 0x0F frame ignored: no more phantom presses, and Learn no longer captures buttons nobody pressed. Also includes the 1.23-1.25 changes: ESP-NOW (AirLift) buttons, Fit-a-new-wheel fixes, CAN 58d backlight dimming.",
+      "boards": {
+        "esp32": {
+          "firmware": {
+            "path": "V1.26/firmware.bin",
+            "size": 1246848,
+            "sha256": "29c02ccbae5d08ea25e431842db6e59e96d3bd5aa79fecfb235f9df51f597c8a"
+          },
+          "filesystem": {
+            "path": "V1.26/littlefs.bin",
+            "size": 655360,
+            "sha256": "a54e1f67da131a56eaddfe3850c4f354522d615d2d6570bfdb028c002b4a2ce5"
+          }
+        },
+        "esp32s3": {
+          "firmware": {
+            "path": "V1.26-S3/firmware.bin",
+            "size": 1225264,
+            "sha256": "bc8e14d0717f121d1ab6c5d39f97b6d8c55332f194f10ea8ab7155816b73874e"
+          },
+          "filesystem": {
+            "path": "V1.26-S3/littlefs.bin",
+            "size": 1048576,
+            "sha256": "6fd7c204e5bd8473fa651e0fd1d59b622b4258abe13ee324ca3611a0412e773a"
+          }
+        }
+      },
+      "firmware": {
+        "path": "V1.26/firmware.bin",
+        "size": 1246848,
+        "sha256": "29c02ccbae5d08ea25e431842db6e59e96d3bd5aa79fecfb235f9df51f597c8a"
+      },
+      "filesystem": {
+        "path": "V1.26/littlefs.bin",
+        "size": 655360,
+        "sha256": "a54e1f67da131a56eaddfe3850c4f354522d615d2d6570bfdb028c002b4a2ce5"
+      }
+    },
+    {
       "version": "1.22",
       "channel": "stable",
       "date": "2026-11-27",
